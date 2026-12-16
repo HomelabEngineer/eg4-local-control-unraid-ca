@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Unraid templates for EG4 Local Control, a self-hosted replacement for the EG4 Monitor cloud portal. It monitors and controls EG4 FlexBOSS inverters and the GridBOSS over your local network: live power flow, charts, every inverter setting, fast grid charging, Storm Mode, automations, MQTT and evcc, with users, single sign-on and two-factor sign-in. Report problems and ask questions in the project's GitHub issues.</Profile>
+  <Icon>https://raw.githubusercontent.com/HomelabEngineer/eg4-local-control-unraid-ca/main/images/maskable-512.png</Icon>
+  <WebPage>https://github.com/HomelabEngineer/EG4-Local-Control</WebPage>
+  <DonateText>Monitoring is free. Sponsoring unlocks controls, automations, Storm Mode, MQTT/evcc and firmware tools.</DonateText>
+  <DonateLink>https://github.com/sponsors/HomelabEngineer</DonateLink>
+</CommunityApplications>
