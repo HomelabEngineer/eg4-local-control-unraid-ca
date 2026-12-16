@@ -33,7 +33,7 @@
   <DonateLink>https://github.com/sponsors/HomelabEngineer</DonateLink>
   <Requires>EG4 FlexBOSS inverters and/or a GridBOSS reachable on your network through their Wi-Fi dongles (TCP port 8000), a Modbus TCP gateway, or a USB-RS485 adapter passed through to the container.</Requires>
   <Changes>
- ### 1.2.2 (2026-12-16)
+### 1.2.2 (2026-12-16)
 - GitHub sign-ins from GitHub Apps expire after 8 hours. The app now saves the refresh token and renews the sign-in automatically. 
 - A rejected GitHub sign-in no longer removes the unlock immediately. Lifetime supporters stay unlocked; monthly sponsors keep the normal 7-day grace period from the last successful check. 
     
