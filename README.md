@@ -46,7 +46,6 @@ Then go to **Docker → Add Container** and pick **EG4-Local-Control** from the 
 | Time zone (`TZ`) | `America/New_York` | Used for schedules, charts and daily totals. |
 | Initial admin password (`WEB_PASSWORD`) | empty | Optional first admin account. |
 | WebUI port *(advanced)* | 8080 | Only used with Bridge networking. |
-| RS485 adapter *(advanced)* | empty | For example `/dev/ttyUSB0`, only for the USB-RS485 connection type. |
 | Log level *(advanced)* | `INFO` | `DEBUG` when troubleshooting. |
 | Simulator *(advanced)* | empty | `1` to try the app with simulated devices. |
 | Emergency: disable sign-in *(advanced)* | empty | `1` only if you're locked out. Clear it afterwards. |
@@ -54,6 +53,10 @@ Then go to **Docker → Add Container** and pick **EG4-Local-Control** from the 
 **Port 8080 already in use?** Switch **Network Type** to **Bridge** and set **WebUI port**
 to a free port. In Bridge mode the container can't see your LAN's address range, so type
 your subnet (for example `192.168.1.0/24`) when scanning for devices.
+
+**Using a USB-RS485 adapter?** Edit the container, click **Add another Path, Port, Variable,
+Label or Device**, choose **Device** and enter the adapter, for example `/dev/ttyUSB0`. Wi-Fi
+dongle and Modbus TCP users don't need this.
 
 **Locked out?** Open the container's console (or SSH to Unraid) and run:
 
