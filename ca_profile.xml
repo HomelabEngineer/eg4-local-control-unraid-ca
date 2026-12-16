@@ -5,4 +5,6 @@
   <WebPage>https://github.com/HomelabEngineer/EG4-Local-Control</WebPage>
   <DonateText>Monitoring is free. Sponsoring unlocks controls, automations, Storm Mode, MQTT/evcc and firmware tools.</DonateText>
   <DonateLink>https://github.com/sponsors/HomelabEngineer</DonateLink>
+  <Support>https://github.com/HomelabEngineer/EG4-Local-Control/issues</Support>
 </CommunityApplications>
+
